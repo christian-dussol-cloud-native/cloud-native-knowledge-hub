@@ -12,6 +12,8 @@
 | [Prometheus](https://github.com/christian-dussol-cloud-native/prometheus) | Metrics collection, alerting and monitoring for cloud-native environments | Educational resources |
 | [OpenTelemetry](https://github.com/christian-dussol-cloud-native/opentelemetry) | Vendor-neutral observability framework for traces, metrics and logs | Educational resources |
 | [Istio](https://github.com/christian-dussol-cloud-native/istio) | Service mesh for mTLS, identity-based authorization, traffic management and L7 metrics | Educational resources |
+| [HAMi](https://github.com/christian-dussol-cloud-native/hami) | GPU virtualization and sharing on Kubernetes | Educational resources |
+| [Fluid](https://github.com/christian-dussol-cloud-native/fluid) | Dataset orchestration and caching on Kubernetes | Educational resources |
 | [Kubernetes](https://github.com/christian-dussol-cloud-native/kubernetes) | Kubernetes | Exploration, studies, educational resources |
 | [Kyverno](https://github.com/christian-dussol-cloud-native/kyverno) | Kyverno policies for compliance and security in financial environments | Kubernetes, Security, Compliance |
 | [Cloud Security](https://github.com/christian-dussol-cloud-native/cloud-security) | Cloud Security | 4C Security Model, API Security |
@@ -25,6 +27,10 @@
 - [Prometheus](https://github.com/christian-dussol-cloud-native/prometheus) - Metrics collection, alerting and monitoring
 - [OpenTelemetry](https://github.com/christian-dussol-cloud-native/opentelemetry) - Vendor-neutral observability framework for traces, metrics and logs
 - [Istio](https://github.com/christian-dussol-cloud-native/istio) - Service mesh: mTLS, identity-based authorization, traffic management and L7 metrics
+
+### Cloud Native AI
+- [HAMi](https://github.com/christian-dussol-cloud-native/hami) - Accelerator sharing: GPU virtualization and sharing on Kubernetes
+- [Fluid](https://github.com/christian-dussol-cloud-native/fluid) - Feeding compute with data: dataset orchestration and caching on Kubernetes
 
 ## 🌟 Featured Content
 

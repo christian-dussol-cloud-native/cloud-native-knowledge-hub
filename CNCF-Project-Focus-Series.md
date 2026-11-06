@@ -42,6 +42,15 @@ The CNCF Project Focus is a learning series where I explore Cloud Native Computi
 | **#5** | **OpenTelemetry** | [opentelemetry](https://github.com/christian-dussol-cloud-native/opentelemetry) | [Carousel](https://github.com/christian-dussol-cloud-native/opentelemetry/blob/main/carousel/CNCF%20Project%20Focus%20%235%20-%20OpenTelemetry.pdf) | [Medium Article](https://medium.com/@christian.dussol/opentelemetry-vendor-neutral-unified-observability-for-cloud-native-d8fccf4475e9) | Mar 2026 | Vendor-neutral observability framework for traces, metrics and logs |
 | **#6** | **Istio** | [istio](https://github.com/christian-dussol-cloud-native/istio) |  |  |  | Service mesh: mTLS, identity-based authorization, traffic management and L7 metrics |
 
+### Arc #3 — Cloud Native AI: Infrastructure
+
+> How do you make an AI workload fit on hardware? This third arc explores CNCF projects that extend Kubernetes for Cloud Native AI, each one adding a primitive that Kubernetes absorbs: sharing the accelerator, feeding it with data, and deciding which jobs get in, and when.
+
+| Episode | Project | GitHub Repository | Carousel | Medium Article | Published | Focus |
+|---------|---------|-------------------|----------|----------------|-----------|-------|
+| **#7** | **HAMi** | [hami](https://github.com/christian-dussol-cloud-native/hami) | [Carousel](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/CNCF%20Project%20Focus%20%237%20-%20HAMi.pdf) |  |  | Accelerator sharing: GPU virtualization and sharing on Kubernetes |
+| **#8** | **Fluid** | [fluid](https://github.com/christian-dussol-cloud-native/fluid) | [Carousel](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/CNCF%20Project%20Focus%20%238%20-%20Fluid.pdf) |  |  | Feeding compute with data: dataset orchestration and caching on Kubernetes |
+
 ---
 
 ## 📋 Episode Details
@@ -143,6 +152,20 @@ Exploring Istio in ambient mode on a local kind cluster, one carousel slide per 
 - How a waypoint moves the enforcement point, and how to move the policy with it
 - Weighted traffic split and request timeout with a Gateway API `HTTPRoute`
 - L7 metrics in Prometheus for code you don't own, from metrics to SLIs
+
+---
+
+### Episode #7: HAMi - Accelerator Sharing
+
+**Description:**
+Opening the Cloud Native AI: Infrastructure arc with HAMi (Heterogeneous AI Computing Virtualization Middleware), the CNCF project that brings GPU virtualization and sharing to Kubernetes: what to do when a whole GPU is too big for a workload.
+
+---
+
+### Episode #8: Fluid - Feeding Compute with Data
+
+**Description:**
+Exploring Fluid, the CNCF project that orchestrates datasets and their caches on Kubernetes: once the accelerator is shared, how the workload running on it is fed with data.
 
 ---
 
