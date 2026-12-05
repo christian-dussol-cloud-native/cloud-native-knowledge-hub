@@ -14,6 +14,7 @@
 | [Istio](https://github.com/christian-dussol-cloud-native/istio) | Service mesh for mTLS, identity-based authorization, traffic management and L7 metrics | Educational resources |
 | [HAMi](https://github.com/christian-dussol-cloud-native/hami) | GPU virtualization and sharing on Kubernetes | Educational resources |
 | [Fluid](https://github.com/christian-dussol-cloud-native/fluid) | Dataset orchestration and caching on Kubernetes | Educational resources |
+| [Kueue and Volcano](https://github.com/christian-dussol-cloud-native/kueue-volcano) | Gang scheduling and batch admission on Kubernetes | Educational resources |
 | [Kubernetes](https://github.com/christian-dussol-cloud-native/kubernetes) | Kubernetes | Exploration, studies, educational resources |
 | [Kyverno](https://github.com/christian-dussol-cloud-native/kyverno) | Kyverno policies for compliance and security in financial environments | Kubernetes, Security, Compliance |
 | [Cloud Security](https://github.com/christian-dussol-cloud-native/cloud-security) | Cloud Security | 4C Security Model, API Security |
@@ -31,6 +32,7 @@
 ### Cloud Native AI
 - [HAMi](https://github.com/christian-dussol-cloud-native/hami) - Accelerator sharing: GPU virtualization and sharing on Kubernetes
 - [Fluid](https://github.com/christian-dussol-cloud-native/fluid) - Feeding compute with data: dataset orchestration and caching on Kubernetes
+- [Kueue and Volcano](https://github.com/christian-dussol-cloud-native/kueue-volcano) - Deciding who gets in: gang scheduling and batch admission on Kubernetes
 
 ## 🌟 Featured Content
 
@@ -48,6 +50,6 @@ This collection is maintained by [Christian Dussol](https://github.com/Christian
 
 ## 📜 License
 
-This repository and all linked projects are licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
+This repository is licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/). Each linked repository states its own license: the most recent ones use Apache-2.0 for code and CC BY-SA 4.0 for content.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
