@@ -48,8 +48,9 @@ The CNCF Project Focus is a learning series where I explore Cloud Native Computi
 
 | Episode | Project | GitHub Repository | Carousel | Medium Article | Published | Focus |
 |---------|---------|-------------------|----------|----------------|-----------|-------|
-| **#7** | **HAMi** | [hami](https://github.com/christian-dussol-cloud-native/hami) | [Carousel](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/CNCF%20Project%20Focus%20%237%20-%20HAMi.pdf) |  |  | Accelerator sharing: GPU virtualization and sharing on Kubernetes |
-| **#8** | **Fluid** | [fluid](https://github.com/christian-dussol-cloud-native/fluid) | [Carousel](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/CNCF%20Project%20Focus%20%238%20-%20Fluid.pdf) |  |  | Feeding compute with data: dataset orchestration and caching on Kubernetes |
+| **#7** | **HAMi** | [hami](https://github.com/christian-dussol-cloud-native/hami) | [Carousel](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/cncf-project-focus-07-hami.pdf) |  |  | Accelerator sharing: GPU virtualization and sharing on Kubernetes |
+| **#8** | **Fluid** | [fluid](https://github.com/christian-dussol-cloud-native/fluid) | [Carousel](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/cncf-project-focus-08-fluid.pdf) |  |  | Feeding compute with data: dataset orchestration and caching on Kubernetes |
+| **#9** | **Kueue and Volcano** | [kueue-volcano](https://github.com/christian-dussol-cloud-native/kueue-volcano) | [Carousel](https://github.com/christian-dussol-cloud-native/kueue-volcano/blob/main/carousel/cncf-project-focus-09-kueue-volcano.pdf) |  |  | Deciding who gets in: gang scheduling and batch admission on Kubernetes |
 
 ---
 
@@ -166,6 +167,13 @@ Opening the Cloud Native AI: Infrastructure arc with HAMi (Heterogeneous AI Comp
 
 **Description:**
 Exploring Fluid, the CNCF project that orchestrates datasets and their caches on Kubernetes: once the accelerator is shared, how the workload running on it is fed with data.
+
+---
+
+### Episode #9: Kueue and Volcano - Deciding Who Gets In
+
+**Description:**
+Closing the Cloud Native AI: Infrastructure arc with gang scheduling: admit a job's pods all at once, or none of them, so that no half-started job holds GPUs it cannot use. Kueue, a Kubernetes subproject owned by SIG Scheduling, decides when a job may start. Volcano, a CNCF Incubating project, schedules a job's pods as one group. Since Kubernetes v1.37, kube-scheduler can also do it natively, in beta and off by default.
 
 ---
 
