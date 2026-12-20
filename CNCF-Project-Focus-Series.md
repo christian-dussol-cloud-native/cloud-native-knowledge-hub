@@ -48,9 +48,9 @@ The CNCF Project Focus is a learning series where I explore Cloud Native Computi
 
 | Episode | Project | GitHub Repository | Carousel | Medium Article | Published | Focus |
 |---------|---------|-------------------|----------|----------------|-----------|-------|
-| **#7** | **HAMi** | [hami](https://github.com/christian-dussol-cloud-native/hami) | [Carousel](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/cncf-project-focus-07-hami.pdf) |  |  | Accelerator sharing: GPU virtualization and sharing on Kubernetes |
-| **#8** | **Fluid** | [fluid](https://github.com/christian-dussol-cloud-native/fluid) | [Carousel](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/cncf-project-focus-08-fluid.pdf) |  |  | Feeding compute with data: dataset orchestration and caching on Kubernetes |
-| **#9** | **Kueue and Volcano** | [kueue-volcano](https://github.com/christian-dussol-cloud-native/kueue-volcano) | [Carousel](https://github.com/christian-dussol-cloud-native/kueue-volcano/blob/main/carousel/cncf-project-focus-09-kueue-volcano.pdf) |  |  | Deciding who gets in: gang scheduling and batch admission on Kubernetes |
+| **#7** | **HAMi** | [hami](https://github.com/christian-dussol-cloud-native/hami) | [Carousel](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/cncf-project-focus-07-hami.pdf) | [Medium Article](https://medium.com/@christian.dussol/understanding-hami-how-kubernetes-pods-share-a-gpu-825a879b6e30) | Dec 2026 | Accelerator sharing: GPU virtualization and sharing on Kubernetes |
+| **#8** | **Fluid** | [fluid](https://github.com/christian-dussol-cloud-native/fluid) | [Carousel](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/cncf-project-focus-08-fluid.pdf) | [Medium Article](https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9) | Dec 2026 | Feeding compute with data: dataset orchestration and caching on Kubernetes |
+| **#9** | **Kueue and Volcano** | [kueue-volcano](https://github.com/christian-dussol-cloud-native/kueue-volcano) | [Carousel](https://github.com/christian-dussol-cloud-native/kueue-volcano/blob/main/carousel/cncf-project-focus-09-kueue-volcano.pdf) | [Medium Article](https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6) | Dec 2026 | Deciding who gets in: gang scheduling and batch admission on Kubernetes |
 
 ---
 
